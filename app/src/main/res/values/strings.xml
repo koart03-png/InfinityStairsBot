@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Infinity Stairs Bot</string>
+    <string name="accessibility_description">Сервис выполняет касания по команде автопилота Infinity Stairs.</string>
+</resources>
